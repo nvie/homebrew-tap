@@ -6,10 +6,10 @@
 # exists once `make release` in the viewdown repo has built the bytes. They are
 # edited as one change, after the build.
 cask "viewdown" do
-  version "1.2.1"
+  version "1.2.2"
   # From the SHA256SUMS line `make release` prints. `:no_check` would defeat the
   # point: the digest is what proves brew got the bytes that were built.
-  sha256 "4a7520dceea61612fcae71f1196ab8c056af3270b50e07c7cc86f84fc3294264"
+  sha256 "47c0a0c466a7cc1f41ecbfebb8cb9bd35206f47767342c60ccbe52a9f6855de6"
 
   url "https://dl.viewdown.app/bin/Viewdown_#{version}_universal.dmg"
   name "Viewdown"
